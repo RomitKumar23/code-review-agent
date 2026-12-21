@@ -2,6 +2,29 @@
 
 An autonomous GitHub bot that reviews pull requests using LLMs (OpenAI, Anthropic Claude, or Ollama locally). Posts structured inline comments back to GitHub automatically.
 
+<p align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+
+</p>
+
+## Screenshots
+
+<table>
+<tr><td width="50%"><img src="docs/screenshots/01-dashboard-overview.png" alt="Review dashboard"/><br/><sub><b>Review dashboard</b></sub></td><td width="50%"><img src="docs/screenshots/02-review-findings-expanded.png" alt="Findings by severity"/><br/><sub><b>Findings by severity</b></sub></td></tr>
+<tr><td width="50%"><img src="docs/screenshots/03-multi-repo-reviews.png" alt="Multiple repos and job states"/><br/><sub><b>Multiple repos and job states</b></sub></td><td width="50%"><img src="docs/screenshots/04-sample-pr-review-comment.png" alt="Sample bot comment on a PR"/><br/><sub><b>Sample bot comment on a PR</b></sub></td></tr>
+</table>
+
+<sub>Screenshots are rendered from the real UI using sample demo data.</sub>
+
+
 ## Architecture
 
 ```
